@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ASLO Phase 2</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>ASLO <span>Phase 2</span></h1>
+    <p class="sub">Real-time Sign → Text</p>
+
+    <section class="grid">
+      <div class="card camera-card">
+        <video id="camera" autoplay playsinline muted></video>
+        <canvas id="frame" hidden></canvas>
+        <div id="status" class="status">Camera stopped</div>
+      </div>
+
+      <div class="card result-card">
+        <div class="small">Detected sign</div>
+        <div id="gesture" class="gesture">IDLE</div>
+        <div id="confidence" class="confidence">Confidence: 0%</div>
+        <div id="sentence" class="sentence">Waiting…</div>
+        <div class="buttons">
+          <button id="start">Start camera</button>
+          <button id="stop" class="secondary">Stop</button>
+          <button id="undo" class="secondary">Undo</button>
+          <button id="clear" class="secondary">Clear</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
